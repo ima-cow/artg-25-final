@@ -35,7 +35,7 @@ func _process(_delta: float) -> void:
 
 func change(text: String) -> void:
 	if not text == "":
-			get_parent().get_child(3).queue_free()
+			get_parent().get_child(2).queue_free()
 			print(text_processed[0])
 			add_sibling(load(text_processed[0]).instantiate())
 			
