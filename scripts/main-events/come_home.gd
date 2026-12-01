@@ -2,6 +2,9 @@ extends Control
 
 
 func _ready() -> void:
+	if Global.has_partner:
+		$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/home_partner.MOV.ogv")
+	
 	await Global.interact
 
 	$CenterContainer/IntroLabel.hide()

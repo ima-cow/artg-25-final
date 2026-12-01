@@ -2,6 +2,13 @@ extends Control
 
 
 func _ready() -> void:
+	if Global.college_grad:
+		if randf() > 0.3:
+			$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/work_exel.ogv")
+	elif Global.trade_grad:
+		if randf() > 0.2:
+			$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/work_bike.ogv")
+	
 	add_child(preload("res://scenes/morning.tscn").instantiate())
 	get_child(0).hide()
 	get_child(1).hide()

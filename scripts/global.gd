@@ -5,6 +5,9 @@ var has_partner := false
 var doomscrolled := false
 signal interact
 
+var trade_grad := false
+var college_grad := false
+
 
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("interact"):
