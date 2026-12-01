@@ -3,36 +3,42 @@ extends Control
 
 var next_scene: PackedScene
 
-func _on_scroll_button_pressed() -> void:
+func _on_one_button_pressed() -> void:
 	$CenterContainer/VBoxContainer/IntroLabel.hide()
 	$CenterContainer/VBoxContainer/OneLabel.show()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/OneButton.hide()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/TwoButton.hide()
+	Global.has_partner = true
 
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/OneLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$AspectRatioContainer.show()
+	$Panel.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/help.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()
 
-func _on_study_button_pressed() -> void:
+func _on_two_button_pressed() -> void:
 	$CenterContainer/VBoxContainer/IntroLabel.hide()
 	$CenterContainer/VBoxContainer/TwoLabel.show()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/OneButton.hide()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/TwoButton.hide()
+	Global.has_partner = false
 
 	await Global.interact
 
-	$CenterContainer/VBoxContainer/TwoLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$CenterContainer/VBoxContainer/OneLabel.hide()
+	$AspectRatioContainer.show()
+	$Panel.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/dont_help.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()

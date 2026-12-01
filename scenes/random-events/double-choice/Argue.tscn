@@ -2,8 +2,29 @@
 
 [ext_resource type="Script" uid="uid://6b62vi2b8fvs" path="res://scripts/random-events/argue.gd" id="1_03pvf"]
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_gtp66"]
-[ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_5mxru"]
+[ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="3_0rt1d"]
+[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="4_8dsot"]
 [ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="4_a1hxk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jnyc"]
+corner_radius_top_left = 20
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qvqqr"]
+shader = ExtResource("3_0rt1d")
+shader_parameter/radius_scale = 0.1
+shader_parameter/rounded_corner_top_left = true
+shader_parameter/rounded_corner_top_right = true
+shader_parameter/rounded_corner_bottom_left = true
+shader_parameter/rounded_corner_bottom_right = true
+shader_parameter/width = 1.0
+shader_parameter/height = 1.0
 
 [node name="Argue" type="Control" unique_id=135351480]
 layout_mode = 3
@@ -27,10 +48,6 @@ grow_vertical = 2
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
-
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CenterContainer" unique_id=87579441]
-layout_mode = 2
-stream = ExtResource("2_5mxru")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=769756120]
 layout_mode = 2
@@ -68,6 +85,40 @@ text = "Break up"
 [node name="StayButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1542537033]
 layout_mode = 2
 text = "Stay together"
+
+[node name="Panel" type="Panel" parent="." unique_id=2098203404]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1693132059]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 0.5625
+
+[node name="PanelContainer" type="PanelContainer" parent="AspectRatioContainer" unique_id=630017336]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0jnyc")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1578553545]
+material = SubResource("ShaderMaterial_qvqqr")
+layout_mode = 2
+stream = ExtResource("4_8dsot")
+autoplay = true
+expand = true
 
 [node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("4_a1hxk")]
 

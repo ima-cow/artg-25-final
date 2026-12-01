@@ -2,8 +2,8 @@
 
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_1hkav"]
 [ext_resource type="Script" uid="uid://bmxdkit51d1at" path="res://scripts/main-events/frist_trade.gd" id="1_5756m"]
+[ext_resource type="VideoStream" uid="uid://c88jejh64x7s" path="res://assets/videos/first_trade.ogv" id="4_s60bm"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="4_swcv1"]
-[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="5_xqabi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xcx5y"]
 corner_radius_top_left = 20
@@ -87,6 +87,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_xcx5y")
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1844569934]
 material = SubResource("ShaderMaterial_6ajjs")
 layout_mode = 2
-stream = ExtResource("5_xqabi")
+stream = ExtResource("4_s60bm")
 autoplay = true
 expand = true

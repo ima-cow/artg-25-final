@@ -11,25 +11,25 @@ func _process(_delta: float) -> void:
 		interact.emit()
 
 func get_random_scene() -> PackedScene:
-	return preload("res://scenes/main-events/come_home.tscn")
-	#var scene_options := [preload("res://scenes/random-events/single-choice/Book.tscn"),
-		#preload("res://scenes/random-events/single-choice/Dinner.tscn"),
-		#preload("res://scenes/random-events/single-choice/Door.tscn"),
-		#preload("res://scenes/random-events/single-choice/Party.tscn"),
-		#preload("res://scenes/random-events/single-choice/Spill Coffee.tscn"),
-		#preload("res://scenes/random-events/double-choice/Help Lady.tscn")
-	#]
-#
-	#if in_school:
-		#scene_options.append(preload("res://scenes/random-events/single-choice/Bad Exam.tscn"))
-		#scene_options.append(preload("res://scenes/random-events/single-choice/Good Exam.tscn"))
-		#scene_options.append(preload("res://scenes/random-events/double-choice/Note.tscn"))
-		#scene_options.append(preload("res://scenes/random-events/double-choice/Doomscroll.tscn"))
-#
-		#if doomscrolled:
-			#scene_options.append(preload("res://scenes/random-events/single-choice/Bad Exam.tscn"))
-#
-	#if has_partner:
-		#scene_options.append(preload("res://scenes/random-events/double-choice/Argue.tscn"))
-#
-	#return scene_options[randi_range(0, scene_options.size() - 1)]
+	var scene_options := [preload("res://scenes/random-events/single-choice/fart.tscn"),
+		preload("res://scenes/random-events/single-choice/walk_person.tscn"),
+		preload("res://scenes/random-events/single-choice/bad_tat.tscn"),
+		preload("res://scenes/random-events/single-choice/scroll.tscn"),
+		preload("res://scenes/random-events/single-choice/wave.tscn"),
+		preload("res://scenes/random-events/single-choice/book.tscn"),
+		preload("res://scenes/random-events/single-choice/fire.tscn")
+	]
+
+	if in_school:
+		scene_options.append(preload("res://scenes/random-events/single-choice/Bad Exam.tscn"))
+		scene_options.append(preload("res://scenes/random-events/single-choice/good_exam.tscn"))
+		scene_options.append(preload("res://scenes/random-events/double-choice/Note.tscn"))
+		scene_options.append(preload("res://scenes/random-events/double-choice/Doomscroll.tscn"))
+
+		if doomscrolled:
+			scene_options.append(preload("res://scenes/random-events/single-choice/Bad Exam.tscn"))
+
+	if has_partner:
+		scene_options.append(preload("res://scenes/random-events/double-choice/Argue.tscn"))
+
+	return scene_options[randi_range(0, scene_options.size() - 1)]

@@ -11,10 +11,12 @@ func _on_break_button_pressed() -> void:
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/BreakLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$Panel.show()
+	$AspectRatioContainer.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/break_up.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()
@@ -29,10 +31,12 @@ func _on_stay_button_pressed() -> void:
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/StayLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$Panel.show()
+	$AspectRatioContainer.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/stay_together.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()

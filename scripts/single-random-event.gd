@@ -9,8 +9,8 @@ func _ready() -> void:
 
 	await  Global.interact
 
-	get_child(2).get_child(1).reparent($".")
-	get_child(2).queue_free()
+	get_node("Morning").get_child(1).reparent($".")
+	get_node("Morning").queue_free()
 	get_child(0).show()
 	get_child(1).show()
 

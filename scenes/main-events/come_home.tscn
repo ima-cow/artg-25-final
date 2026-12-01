@@ -55,7 +55,7 @@ text = "Did you enjoy work today?"
 [node name="OutroLabel" type="Label" parent="CenterContainer" unique_id=1425986311]
 visible = false
 layout_mode = 2
-text = "Wage Slave."
+text = "Why even go through all this life just to become a wage slave."
 
 [node name="Panel" type="Panel" parent="." unique_id=1172127864]
 visible = false

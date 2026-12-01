@@ -4,7 +4,7 @@
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_jqd73"]
 [ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_jqd73"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="4_2bkdo"]
-[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="5_ern06"]
+[ext_resource type="VideoStream" uid="uid://bwhxk4agnsloq" path="res://assets/videos/grad_stach.ogv" id="5_2bkdo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ya02p"]
 corner_radius_top_left = 20
@@ -92,7 +92,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_ya02p")
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1144045321]
 material = SubResource("ShaderMaterial_827js")
 layout_mode = 2
-stream = ExtResource("5_ern06")
+stream = ExtResource("5_2bkdo")
 autoplay = true
 expand = true
 

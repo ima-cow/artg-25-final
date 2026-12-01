@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://jqi1bo4en5hl" path="res://scripts/main-events/grad_highschool.gd" id="1_103nv"]
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_plkge"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="3_xuysm"]
-[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="4_hjixh"]
+[ext_resource type="VideoStream" uid="uid://dftijfctkh5ig" path="res://assets/videos/grad.ogv" id="4_xuysm"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toap3"]
 corner_radius_top_left = 20
@@ -89,6 +89,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_toap3")
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1032243577]
 material = SubResource("ShaderMaterial_vwvtl")
 layout_mode = 2
-stream = ExtResource("4_hjixh")
+stream = ExtResource("4_xuysm")
 autoplay = true
 expand = true

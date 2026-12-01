@@ -13,10 +13,12 @@ func _on_one_button_pressed() -> void:
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/OneLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$AspectRatioContainer.show()
+	$Panel.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/say_yes.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()
@@ -30,11 +32,13 @@ func _on_two_button_pressed() -> void:
 
 	await Global.interact
 
-	$CenterContainer/VBoxContainer/TwoLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$CenterContainer/VBoxContainer/OneLabel.hide()
+	$AspectRatioContainer.show()
+	$Panel.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/say_no.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()

@@ -13,10 +13,11 @@ func _on_scroll_button_pressed() -> void:
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/ScrollLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
-
-	await $CenterContainer/VideoStreamPlayer.finished
+	$Panel.show()
+	$AspectRatioContainer.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/scroll.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()
@@ -31,10 +32,12 @@ func _on_study_button_pressed() -> void:
 	await Global.interact
 
 	$CenterContainer/VBoxContainer/StudyLabel.hide()
-	$CenterContainer/VideoStreamPlayer.stream = preload("res://assets/videos/sample.ogv")
-	$CenterContainer/VideoStreamPlayer.play()
+	$Panel.show()
+	$AspectRatioContainer.show()
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.stream = preload("res://assets/videos/study.ogv")
+	$AspectRatioContainer/PanelContainer/VideoStreamPlayer.play()
 
-	await $CenterContainer/VideoStreamPlayer.finished
+	await $AspectRatioContainer/PanelContainer/VideoStreamPlayer.finished
 
 	add_sibling(next_scene.instantiate())
 	queue_free()
