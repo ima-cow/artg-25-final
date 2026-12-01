@@ -29,6 +29,6 @@ func _ready() -> void:
 	await  Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Work.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/work.tscn")
 	add_sibling(next_scene)
 	queue_free()

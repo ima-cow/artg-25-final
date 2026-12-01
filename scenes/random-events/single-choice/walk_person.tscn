@@ -3,7 +3,7 @@
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_6c5rn"]
 [ext_resource type="Script" uid="uid://8xel5s817y8i" path="res://scripts/single-random-event.gd" id="2_3ttu6"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="3_1q57w"]
-[ext_resource type="VideoStream" uid="uid://chpmssoev0gfw" path="res://assets/videos/walk_person.ogv" id="4_6c5rn"]
+[ext_resource type="VideoStream" uid="uid://dnyjm4yhw0ubd" path="res://assets/videos/walk_person.ogv" id="4_6c5rn"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e2gt1"]
 corner_radius_top_left = 20

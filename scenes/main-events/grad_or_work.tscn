@@ -64,7 +64,7 @@ text = "Accept"
 
 [node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("3_q5htt")]
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/RejectButton" to="." method="_on_reject_button_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/RejectButton" to="." method="_on_stay_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/RejectButton" to="." method="_on_reject_button_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/AcceptButton" to="." method="_on_drop_button_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/AcceptButton" to="." method="_on_accept_button_pressed"]

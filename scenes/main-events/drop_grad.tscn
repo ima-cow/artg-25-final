@@ -42,7 +42,9 @@ text = "Go for it. Grad school was always the icing on the cake anyways."
 [node name="StayLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1993117857]
 visible = false
 layout_mode = 2
-text = "You got this. Once you graduate you will be one of the most qualified canidates for any job you want."
+text = "You got this. Once you graduate you will be one of the most 
+qualified canidates for any job you want."
+horizontal_alignment = 1
 
 [node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=1476285152]
 layout_mode = 2

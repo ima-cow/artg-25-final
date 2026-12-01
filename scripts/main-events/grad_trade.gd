@@ -2,6 +2,7 @@ extends Control
 
 func _ready() -> void:
 	Global.in_school = false
+	Global.trade_grad = true
 	add_child(preload("res://scenes/morning.tscn").instantiate())
 	get_child(0).hide()
 	get_child(1).hide()
@@ -28,6 +29,6 @@ func _ready() -> void:
 	await  Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Work.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/work.tscn")
 	add_sibling(next_scene)
 	queue_free()

@@ -6,11 +6,6 @@ func _ready() -> void:
 	get_child(1).hide()
 
 	await  Global.interact
-	add_child(preload("res://scenes/morning.tscn").instantiate())
-	get_child(0).hide()
-	get_child(1).hide()
-
-	await  Global.interact
 
 	get_child(4).get_child(1).reparent($".")
 	get_child(4).queue_free()
@@ -31,6 +26,6 @@ func _ready() -> void:
 	await  Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Drop trade.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/drop_trade.tscn")
 	add_sibling(next_scene)
 	queue_free()

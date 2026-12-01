@@ -10,7 +10,7 @@ func _on_trade_button_pressed() -> void:
 
 	await Global.interact
 
-	var next_scene := preload("res://scenes/main-events/FristTrade.tscn").instantiate()
+	var next_scene := preload("res://scenes/main-events/first_trade.tscn").instantiate()
 	add_sibling(next_scene)
 	queue_free()
 
@@ -25,7 +25,7 @@ func _on_work_button_pressed() -> void:
 
 	await Global.interact
 
-	var next_scene := preload("res://scenes/main-events/Work.tscn").instantiate()
+	var next_scene := preload("res://scenes/main-events/work.tscn").instantiate()
 	add_sibling(next_scene)
 	queue_free()
 

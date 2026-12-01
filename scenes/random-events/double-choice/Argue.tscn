@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://6b62vi2b8fvs" path="res://scripts/random-events/argue.gd" id="1_03pvf"]
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_gtp66"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="3_0rt1d"]
-[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="4_8dsot"]
+[ext_resource type="VideoStream" uid="uid://0tijhfqflf0t" path="res://assets/videos/exam_bad.ogv" id="4_8dsot"]
 [ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="4_a1hxk"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jnyc"]

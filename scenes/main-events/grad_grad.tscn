@@ -2,9 +2,9 @@
 
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_6pd1c"]
 [ext_resource type="Script" uid="uid://drqt15pxvjbvf" path="res://scripts/main-events/grad_grad.gd" id="1_p58y4"]
-[ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_6pd1c"]
+[ext_resource type="VideoStream" uid="uid://d1i28s8u85dfb" path="res://assets/videos/sample.ogv" id="2_6pd1c"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="4_aql25"]
-[ext_resource type="VideoStream" uid="uid://seunm582pvch" path="res://assets/videos/grad_jump.ogv" id="5_aql25"]
+[ext_resource type="VideoStream" uid="uid://dp3r5s0yn0pg4" path="res://assets/videos/grad_jump.ogv" id="5_aql25"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wxhvd"]
 corner_radius_top_left = 20
@@ -51,7 +51,8 @@ offset_bottom = 648.0
 
 [node name="IntroLabel" type="Label" parent="CenterContainer" unique_id=46825803]
 layout_mode = 2
-text = "You made it! Years and years of education and you are ready to get a job you enjoy!"
+text = "You made it! Years and years of education 
+and you are ready to get a job you enjoy!"
 
 [node name="OutroLabel" type="Label" parent="CenterContainer" unique_id=1425986311]
 visible = false

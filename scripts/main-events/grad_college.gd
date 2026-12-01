@@ -2,6 +2,8 @@ extends Control
 
 
 func _ready() -> void:
+	Global.in_school = false
+	Global.college_grad = true
 	add_child(preload("res://scenes/morning.tscn").instantiate())
 	get_child(0).hide()
 	get_child(1).hide()

@@ -10,7 +10,7 @@ func _on_stay_button_pressed() -> void:
 	await Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Grad highschool.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/grad_high.tscn")
 	add_sibling(next_scene)
 	queue_free()
 
@@ -25,6 +25,6 @@ func _on_drop_button_pressed() -> void:
 	await Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Trade or work.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/trade_or_work.tscn")
 	add_sibling(next_scene)
 	queue_free()

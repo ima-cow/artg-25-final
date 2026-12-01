@@ -3,6 +3,7 @@
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_7vpq5"]
 [ext_resource type="Script" uid="uid://csodiqijqfdj7" path="res://scripts/main-events/come_home.gd" id="1_kmyij"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="4_j200y"]
+[ext_resource type="VideoStream" uid="uid://typ3gdpxwlcv" path="res://assets/videos/home_single.ogv" id="4_w27q8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lv3a3"]
 corner_radius_top_left = 20
@@ -47,14 +48,22 @@ layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 
-[node name="IntroLabel" type="Label" parent="CenterContainer" unique_id=46825803]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1269464619]
+layout_mode = 2
+
+[node name="IntroLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=46825803]
 layout_mode = 2
 text = "Did you enjoy work today?"
 
-[node name="OutroLabel" type="Label" parent="CenterContainer" unique_id=1425986311]
+[node name="OutroLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1425986311]
 visible = false
 layout_mode = 2
 text = "Why even go through all this life just to become a wage slave."
+
+[node name="MoneyLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=742657120]
+visible = false
+layout_mode = 2
+vertical_alignment = 1
 
 [node name="Panel" type="Panel" parent="." unique_id=1172127864]
 visible = false
@@ -86,5 +95,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_lv3a3")
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=72174168]
 material = SubResource("ShaderMaterial_kg5q4")
 layout_mode = 2
+stream = ExtResource("4_w27q8")
 autoplay = true
 expand = true

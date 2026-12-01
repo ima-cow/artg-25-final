@@ -10,7 +10,7 @@ func _on_accept_button_pressed() -> void:
 
 	await Global.interact
 
-	var next_scene := preload("res://scenes/main-events/FristTrade.tscn").instantiate()
+	var next_scene := preload("res://scenes/main-events/first_trade.tscn").instantiate()
 	add_sibling(next_scene)
 	queue_free()
 
@@ -24,6 +24,6 @@ func _on_reject_button_pressed() -> void:
 	await Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Work.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/work.tscn")
 	add_sibling(next_scene)
 	queue_free()

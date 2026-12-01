@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://cj72lr16rhiv3"]
 
-[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_cmdcx"]
+[ext_resource type="Theme" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_cmdcx"]
 [ext_resource type="Script" uid="uid://dd53w0uqh22pm" path="res://scripts/main-events/work.gd" id="1_suyjq"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="3_cmdcx"]
+[ext_resource type="VideoStream" uid="uid://cfeoujlj18hkp" path="res://assets/videos/work_cafe.ogv" id="4_nt2tw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nt2tw"]
 corner_radius_top_left = 20
@@ -86,5 +87,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_nt2tw")
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1173320453]
 material = SubResource("ShaderMaterial_airj0")
 layout_mode = 2
+stream = ExtResource("4_nt2tw")
 autoplay = true
 expand = true

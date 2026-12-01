@@ -2,7 +2,7 @@
 
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_178qe"]
 [ext_resource type="Script" uid="uid://cgicxmh0sh1gx" path="res://scripts/main-events/first_day_of_highscool.gd" id="1_cjflc"]
-[ext_resource type="VideoStream" uid="uid://cci88ysypnxbb" path="res://assets/videos/first_high.ogv" id="4_guex7"]
+[ext_resource type="VideoStream" uid="uid://ptbpqkx5uvg" path="res://assets/videos/first_high.ogv" id="4_guex7"]
 [ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="4_wusb4"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="5_geney"]
 

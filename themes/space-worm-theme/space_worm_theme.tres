@@ -9,7 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://cwpjdqbvip2vt" path="res://themes/space-worm-theme/textedit/TextEditWhite.png" id="5_3rf8f"]
 [ext_resource type="Texture2D" uid="uid://booobtrqy6c1m" path="res://themes/space-worm-theme/checkbox/Checkbox_Purple_Unchecked.png" id="5_5wwnj"]
 [ext_resource type="Texture2D" uid="uid://bk7etkvyd8tlh" path="res://themes/space-worm-theme/checkbox/Checkbox_Blue_Unchecked.png" id="5_f0op2"]
-[ext_resource type="Texture2D" uid="uid://c1nih1844agfm" path="res://themes/space-worm-theme/textedit/TextEditDisabled.png" id="6_ks1cx"]
 [ext_resource type="Texture2D" uid="uid://cdrydq61w6idd" path="res://themes/space-worm-theme/scrollbar/Slider_Blue_Grabber.png" id="8_8ni7u"]
 [ext_resource type="Texture2D" uid="uid://w58p2fbmrwo0" path="res://themes/space-worm-theme/general/LighterBlue.png" id="8_88cds"]
 [ext_resource type="Texture2D" uid="uid://csrulumai2we" path="res://themes/space-worm-theme/general/Grabber1.png" id="9_b2ttu"]
@@ -163,21 +162,18 @@ bg_color = Color(0.08627451, 0.2627451, 0.3019608, 1)
 bg_color = Color(0.08627451, 0.2627451, 0.3019608, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mqfcp"]
-texture = ExtResource("5_3rf8f")
 texture_margin_left = 8.0
 texture_margin_top = 8.0
 texture_margin_right = 8.0
 texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3tphg"]
-texture = ExtResource("5_3rf8f")
 texture_margin_left = 8.0
 texture_margin_top = 8.0
 texture_margin_right = 8.0
 texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e64vi"]
-texture = ExtResource("6_ks1cx")
 texture_margin_left = 8.0
 texture_margin_top = 8.0
 texture_margin_right = 8.0

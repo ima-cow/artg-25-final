@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c51bntcaq6eaj"]
+
+[ext_resource type="Script" uid="uid://dm7t54uw0d8bp" path="res://scripts/scene_switch.gd" id="1_xmwxe"]
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="2_7o6t7"]
+
+[node name="SceneSwitch" type="Control" unique_id=1809866154]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xmwxe")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1673889737]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer" unique_id=1333101070]
+visible = false
+layout_mode = 2
+theme = ExtResource("2_7o6t7")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+placeholder_text = "_____"
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=656411717]
+visible = false
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 0)
+text = "Test"
+
+[node name="Label" type="Label" parent="." unique_id=1676921361]
+visible = false
+layout_mode = 0
+offset_top = 44.0
+offset_right = 9.0
+offset_bottom = 67.0
+text = "*"

@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://bjoxwcvvbls2o" path="res://scripts/main-events/grad_trade.gd" id="1_pbf1q"]
 [ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_vo8tp"]
-[ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_xr2oq"]
+[ext_resource type="VideoStream" uid="uid://d1i28s8u85dfb" path="res://assets/videos/sample.ogv" id="2_xr2oq"]
 [ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="4_ihu5h"]
-[ext_resource type="VideoStream" uid="uid://seunm582pvch" path="res://assets/videos/grad_jump.ogv" id="5_ihu5h"]
+[ext_resource type="VideoStream" uid="uid://dp3r5s0yn0pg4" path="res://assets/videos/grad_jump.ogv" id="5_ihu5h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4v3ht"]
 corner_radius_top_left = 20
@@ -56,7 +56,9 @@ text = "Congratulations! You made it all the way through trade school and gradua
 [node name="OutroLabel" type="Label" parent="CenterContainer" unique_id=1425986311]
 visible = false
 layout_mode = 2
-text = "Amazing job! You will definitly be able to get a job that is satisfying for you now."
+text = "Amazing job! You will definitly be able 
+to get a job that is satisfying for you now."
+horizontal_alignment = 1
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CenterContainer" unique_id=1705663990]
 layout_mode = 2

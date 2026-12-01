@@ -16,7 +16,7 @@ func _on_accept_button_pressed() -> void:
 
 func _on_reject_button_pressed() -> void:
 	$CenterContainer/VBoxContainer/IntroLabel.hide()
-	$CenterContainer/VBoxContainer/StayLabel.show()
+	$CenterContainer/VBoxContainer/RejectLabel.show()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/AcceptButton.hide()
 	$CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/RejectButton.hide()
 	Global.in_school = false
@@ -24,6 +24,6 @@ func _on_reject_button_pressed() -> void:
 	await Global.interact
 
 	var next_scene := Global.get_random_scene().instantiate()
-	next_scene.next_scene = preload("res://scenes/main-events/Work.tscn")
+	next_scene.next_scene = preload("res://scenes/main-events/work.tscn")
 	add_sibling(next_scene)
 	queue_free()

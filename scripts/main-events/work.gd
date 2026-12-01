@@ -34,7 +34,7 @@ func _ready() -> void:
 
 	await  Global.interact
 
-	var next_scene := Global.get_random_scene().instantiate()
+	var next_scene:Node = Global.get_random_scene().instantiate()
 	next_scene.next_scene = preload("res://scenes/main-events/come_home.tscn")
 	add_sibling(next_scene)
 	queue_free()

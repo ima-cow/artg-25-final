@@ -20,7 +20,9 @@ func get_random_scene() -> PackedScene:
 		preload("res://scenes/random-events/single-choice/scroll.tscn"),
 		preload("res://scenes/random-events/single-choice/wave.tscn"),
 		preload("res://scenes/random-events/single-choice/book.tscn"),
-		preload("res://scenes/random-events/single-choice/fire.tscn")
+		preload("res://scenes/random-events/single-choice/fire.tscn"),
+		preload("res://scenes/random-events/double-choice/Help Lady.tscn"),
+		preload("res://assets/videos/wave.ogv")
 	]
 
 	if in_school:

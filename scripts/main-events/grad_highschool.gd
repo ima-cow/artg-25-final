@@ -29,6 +29,6 @@ func _ready() -> void:
 
 	await  Global.interact
 
-	var next_scene := preload("res://scenes/main-events/Grad trade or work.tscn").instantiate()
+	var next_scene := preload("res://scenes/main-events/trade_work_or_college.tscn").instantiate()
 	add_sibling(next_scene)
 	queue_free()
