@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dv3avk5kc3wiw"]
+[gd_scene format=3 uid="uid://bycflk1yafvuk"]
 
 [ext_resource type="AudioStream" uid="uid://dvg1dtcdy5y5u" path="res://assets/button.mp3" id="1_q45hi"]
 [ext_resource type="Script" uid="uid://x1xg25dvik0d" path="res://scripts/audio.gd" id="2_ybffx"]
