@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cj72lr16rhiv3"]
+
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_cmdcx"]
+[ext_resource type="Script" uid="uid://dd53w0uqh22pm" path="res://scripts/main-events/work.gd" id="1_suyjq"]
+[ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_a3tpb"]
+
+[node name="Work" type="Control" unique_id=135351480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_cmdcx")
+script = ExtResource("1_suyjq")
+
+[node name="PanelContainer" type="Panel" parent="." unique_id=1455734366]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=688201835]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="IntroLabel" type="Label" parent="CenterContainer" unique_id=46825803]
+layout_mode = 2
+text = "Ready for your first day at work?"
+
+[node name="OutroLabel" type="Label" parent="CenterContainer" unique_id=1425986311]
+visible = false
+layout_mode = 2
+text = "What a day. Did you have fun?"
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CenterContainer" unique_id=1705663990]
+layout_mode = 2
+stream = ExtResource("2_a3tpb")
+
+[connection signal="finished" from="CenterContainer/VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

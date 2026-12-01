@@ -1,0 +1,18 @@
+extends Control
+
+
+func _ready() -> void:
+	await Global.interact
+
+	$CenterContainer/IntroLabel.hide()
+	$CenterContainer/VideoStreamPlayer.play()
+
+	await $CenterContainer/VideoStreamPlayer.finished
+
+	$CenterContainer/VideoStreamPlayer.hide()
+	$CenterContainer/OutroLabel.show()
+
+	await  Global.interact
+
+	get_tree().change_scene_to_file("res://scenes/Main Menu.tscn")
+	queue_free()

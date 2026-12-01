@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dw4wkkupt0dt3"]
+
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_1po8b"]
+[ext_resource type="Script" uid="uid://ccj3pqgsxtvx3" path="res://scripts/main-events/drop_higschool.gd" id="1_nndol"]
+[ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="3_1po8b"]
+
+[node name="DropHighschool" type="Control" unique_id=135351480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_1po8b")
+script = ExtResource("1_nndol")
+
+[node name="PanelContainer" type="Panel" parent="." unique_id=263301329]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=688201835]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=769756120]
+layout_mode = 2
+
+[node name="IntroLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=46825803]
+layout_mode = 2
+text = "This highschool thing is hard. Maybe you just give up."
+
+[node name="DropLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1425986311]
+visible = false
+layout_mode = 2
+text = "That was definitely the right decsion for you. 
+You don't need a highschool diploma to get a job you like."
+horizontal_alignment = 1
+
+[node name="StayLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1993117857]
+visible = false
+layout_mode = 2
+text = "You're right. Keep pushing and you'll end up with a great job you love."
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=1476285152]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer" unique_id=68211348]
+layout_mode = 2
+
+[node name="DropButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1968955613]
+layout_mode = 2
+text = "Drop out"
+
+[node name="StayButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1542537033]
+layout_mode = 2
+text = "Stay in"
+
+[node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("3_1po8b")]
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/DropButton" to="." method="_on_drop_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/StayButton" to="." method="_on_stay_button_pressed"]

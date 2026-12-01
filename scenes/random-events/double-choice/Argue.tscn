@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://c6u5y0jq8k5ph"]
+
+[ext_resource type="Script" uid="uid://6b62vi2b8fvs" path="res://scripts/random-events/argue.gd" id="1_03pvf"]
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_gtp66"]
+[ext_resource type="VideoStream" uid="uid://dqx1mr2mh36nj" path="res://assets/videos/sample.ogv" id="2_5mxru"]
+[ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="4_a1hxk"]
+
+[node name="Argue" type="Control" unique_id=135351480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_gtp66")
+script = ExtResource("1_03pvf")
+
+[node name="PanelContainer" type="Panel" parent="." unique_id=856207453]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=688201835]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="CenterContainer" unique_id=87579441]
+layout_mode = 2
+stream = ExtResource("2_5mxru")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=769756120]
+layout_mode = 2
+
+[node name="IntroLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=46825803]
+layout_mode = 2
+text = "You just got into a massive fight with your partner. 
+Are you sure you want to stay together?"
+horizontal_alignment = 1
+
+[node name="BreakLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1425986311]
+visible = false
+layout_mode = 2
+text = "You made the right choice. 
+The single life is the life for you."
+horizontal_alignment = 1
+
+[node name="StayLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1993117857]
+visible = false
+layout_mode = 2
+text = "True love surives. Give it some time, talk it out, 
+and your relationship will be the better for it."
+horizontal_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=1476285152]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer" unique_id=68211348]
+layout_mode = 2
+
+[node name="BreakButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1968955613]
+layout_mode = 2
+text = "Break up"
+
+[node name="StayButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1542537033]
+layout_mode = 2
+text = "Stay together"
+
+[node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("4_a1hxk")]
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/BreakButton" to="." method="_on_break_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/StayButton" to="." method="_on_stay_button_pressed"]

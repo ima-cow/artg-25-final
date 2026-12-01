@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://cdv1lj37xlq1o"]
+
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_178qe"]
+[ext_resource type="Script" uid="uid://cgicxmh0sh1gx" path="res://scripts/main-events/first_day_of_highscool.gd" id="1_cjflc"]
+[ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="4_wusb4"]
+[ext_resource type="Shader" uid="uid://dotiatqmcm2fp" path="res://shaders/rounded.gdshader" id="5_geney"]
+[ext_resource type="VideoStream" uid="uid://b80lp5hwtutu8" path="res://assets/videos/exam_bad.ogv" id="6_nrbxa"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c6nlf"]
+corner_radius_top_left = 20
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t1i44"]
+shader = ExtResource("5_geney")
+shader_parameter/radius_scale = 0.1
+shader_parameter/rounded_corner_top_left = true
+shader_parameter/rounded_corner_top_right = true
+shader_parameter/rounded_corner_bottom_left = true
+shader_parameter/rounded_corner_bottom_right = true
+shader_parameter/width = 1.0
+shader_parameter/height = 1.0
+
+[node name="Highschool" type="Control" unique_id=135351480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_178qe")
+script = ExtResource("1_cjflc")
+
+[node name="PanelContainer" type="Panel" parent="." unique_id=2046179830]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="PanelContainer" unique_id=688201835]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="IntroLabel" type="Label" parent="PanelContainer/CenterContainer" unique_id=46825803]
+visible = false
+layout_mode = 2
+text = "Welcome to your first day of highschool..."
+
+[node name="OutroLabel" type="Label" parent="PanelContainer/CenterContainer" unique_id=1425986311]
+visible = false
+layout_mode = 2
+text = "Well that was an interesting day. Hopefully tomorrow will be fun."
+
+[node name="MorningLabel" type="Label" parent="PanelContainer/CenterContainer" unique_id=1486991317]
+layout_mode = 2
+text = "Good morning."
+
+[node name="Panel" type="Panel" parent="." unique_id=1603047958]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1773325948]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 0.5625
+
+[node name="PanelContainer" type="PanelContainer" parent="AspectRatioContainer" unique_id=1123406059]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c6nlf")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="AspectRatioContainer/PanelContainer" unique_id=1921325483]
+material = SubResource("ShaderMaterial_t1i44")
+layout_mode = 2
+stream = ExtResource("6_nrbxa")
+autoplay = true
+expand = true
+
+[node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("4_wusb4")]

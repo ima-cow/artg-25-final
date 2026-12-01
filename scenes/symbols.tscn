@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://fjihjyq2cvon"]
+
+[ext_resource type="Script" uid="uid://bli056k03mu8" path="res://scripts/symbols.gd" id="1_s1adj"]
+
+[node name="Symbols" type="Node2D" unique_id=1655892175]
+script = ExtResource("1_s1adj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1968632314]
+position = Vector2(128, 128)
+scale = Vector2(2, 2)
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=742110189]
+position = Vector2(128, 320)
+scale = Vector2(2, 2)
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1159941976]
+position = Vector2(128, 512)
+scale = Vector2(2, 2)
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=16495433]
+position = Vector2(1024, 128)
+scale = Vector2(2, 2)
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1983981135]
+position = Vector2(1016, 320)
+scale = Vector2(2, 2)
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=1916528316]
+position = Vector2(1016, 512)
+scale = Vector2(2, 2)

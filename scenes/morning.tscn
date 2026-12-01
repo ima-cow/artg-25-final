@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bu4e5kxfp0gp7"]
+
+[ext_resource type="Script" uid="uid://c3cw2jspy3v8q" path="res://scripts/morning.gd" id="1_ds1ku"]
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_exavd"]
+[ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="3_y8scg"]
+
+[node name="Morning" type="Control" unique_id=1524769364]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_exavd")
+script = ExtResource("1_ds1ku")
+
+[node name="Panel" type="Panel" parent="." unique_id=1436575542]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="CenterContainer" parent="Panel" unique_id=1445393460]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Panel/Control" unique_id=934637011]
+layout_mode = 2
+
+[node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("3_y8scg")]

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cwgfxpeqev8wq"]
+
+[ext_resource type="Script" uid="uid://d154tut8sap3d" path="res://scripts/main-events/grad_trade_or_work.gd" id="1_drjg0"]
+[ext_resource type="Theme" uid="uid://bqdn1hl5c7fvl" path="res://themes/space-worm-theme/space_worm_theme.tres" id="1_kv3i5"]
+[ext_resource type="PackedScene" uid="uid://fjihjyq2cvon" path="res://scenes/symbols.tscn" id="3_wicq4"]
+
+[node name="CollegeTradeOrWork" type="Control" unique_id=135351480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_kv3i5")
+script = ExtResource("1_drjg0")
+
+[node name="PanelContainer" type="Panel" parent="." unique_id=21549956]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=688201835]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=769756120]
+layout_mode = 2
+
+[node name="IntroLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=46825803]
+layout_mode = 2
+text = "Now that you made it through highschool what do you want to do next?"
+
+[node name="TradeLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1425986311]
+visible = false
+layout_mode = 2
+text = "Let's go. This is really gonna help you get a good job you enjoy."
+
+[node name="WorkLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1993117857]
+visible = false
+layout_mode = 2
+text = "Makes sense. Might as well start looking for a job you like right away."
+
+[node name="CollegeLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=320869058]
+visible = false
+layout_mode = 2
+text = "Great choice. Futhering your education will 
+definitely help you get a job you love."
+horizontal_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=1476285152]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer" unique_id=68211348]
+layout_mode = 2
+
+[node name="TradeButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1968955613]
+layout_mode = 2
+text = "Trade School"
+
+[node name="WorkButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=1542537033]
+layout_mode = 2
+text = "Work"
+
+[node name="CollegeButton" type="Button" parent="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer" unique_id=2134266746]
+layout_mode = 2
+text = "College"
+
+[node name="Symbols" parent="." unique_id=1655892175 instance=ExtResource("3_wicq4")]
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/TradeButton" to="." method="_on_trade_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/WorkButton" to="." method="_on_work_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CenterContainer/HBoxContainer/CollegeButton" to="." method="_on_college_button_pressed"]
